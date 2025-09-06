@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jaya priya Portfolio</title>
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: Arial, sans-serif;
+
+    }
+
+    body {
+
+      line-height: 1.6;
+
+    }
+
+    /* Navbar */
+
+    nav {
+
+      background: #007BFF;
+
+      color: #fff;
+
+      padding: 15px 50px;
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+    }
+
+    nav h1 {
+
+      font-size: 20px;
+
+    }
+
+    nav ul {
+
+      list-style: none;
+
+      display: flex;
+
+      gap: 20px;
+
+    }
+
+    nav ul li a {
+
+      color: white;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    nav ul li a:hover {
+
+      text-decoration: underline;
+
+    }
+
+    /* Hero Section */
+
+    .hero {
+
+      background: #007BFF;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 100px 20px;
+
+    }
+
+    .hero h1 {
+
+      font-size: 48px;
+
+    }
+
+    .hero p {
+
+      font-size: 20px;
+
+      margin: 10px 0 20px;
+
+    }
+
+    .hero button {
+
+      padding: 10px 20px;
+
+      font-size: 16px;
+
+      background: white;
+
+      color: #007BFF;
+
+      border: none;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+    }
+
+    .hero button:hover {
+
+      background: #f1f1f1;
+
+    }
+
+    /* About Section */
+
+    .about {
+
+      padding: 50px 20px;
+
+      text-align: center;
+
+      background: #f9f9f9;
+
+    }
+
+    .about h2 {
+
+      color: #007BFF;
+
+      margin-bottom: 20px;
+
+    }
+
+    .about img {
+
+      width: 120px;
+
+      height: 120px;
+
+      border-radius: 50%;
+
+      margin-bottom: 15px;
+
+    }
+
+    /* Projects Section */
+
+    .projects {
+
+      padding: 50px 20px;
+
+      text-align: center;
+
+    }
+
+    .projects h2 {
+
+      color: #007BFF;
+
+      margin-bottom: 30px;
+
+    }
+
+    .project-list {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+      gap: 20px;
+
+      max-width: 800px;
+
+      margin: auto;
+
+    }
+
+    .project {
+
+      background: #fff;
+
+      padding: 20px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+    }
+
+    .project:hover {
+
+      transform: scale(1.05);
+
+      transition: 0.3s;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav>
+
+    <h1>Jaya priya Portfolio</h1>
+
+    <ul>
+
+      <li><a href="#home">Home</a></li>
+
+      <li><a href="#about">About</a></li>
+
+      <li><a href="#projects">Projects</a></li>
+
+      <li><a href="#contact">Contact</a></li>
+
+    </ul>
+
+  </nav>
+
+  <!-- Hero Section -->
+
+  <section class="hero" id="home">
+
+    <h1>Hello, I'm Jaya Priya</h1>
+
+    <p>A passionate student learning web development 🚀</p>
+
+    <button>View My Work</button>
+
+  </section>
+
+  <!-- About Section -->
+
+  <section class="about" id="about">
+
+    <h2>About Me</h2>
+
+    <img src="profile.jpg" alt="Profile Picture">
+
+    <p>This is where your profile photo and description would go.</p>
+
+  </section>
+
+  <!-- Projects Section -->
+
+  <section class="projects" id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="project-list">
+
+      <div class="project">Project 1</div>
+
+      <div class="project">Project 2</div>
+
+      <div class="project">Project 3</div>
+
+    </div>
+
+  </section>
+
+</body>
+
+</html>
+
